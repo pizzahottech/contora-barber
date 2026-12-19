@@ -831,6 +831,59 @@ button {
   text-transform: uppercase;
 }
 
+.master__connect {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.master__connect-label {
+  margin: 0;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.master__channels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.btn--channel {
+  align-items: stretch;
+  min-height: 64px;
+  padding: 0.68rem 0.7rem 0.74rem;
+  gap: 0;
+}
+
+.btn--channel-primary {
+  grid-column: 1 / -1;
+  border-color: var(--accent);
+}
+
+.btn--channel .btn__body {
+  justify-content: space-between;
+  gap: 0.42rem;
+}
+
+.btn--channel .btn__kicker {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  line-height: 1.1;
+}
+
+.btn--channel .btn__value {
+  font-size: clamp(0.75rem, 4vw, 0.92rem);
+  letter-spacing: -0.02em;
+  line-height: 1.14;
+  white-space: nowrap;
+}
+
 .master__contact {
   display: flex;
   flex-direction: column;
@@ -1194,6 +1247,16 @@ button {
     padding: 0.25rem 0 0.25rem clamp(1.5rem, 3vw, 2.5rem);
     border-top: 0;
     border-left: 1px solid var(--line);
+  }
+}
+
+@media (min-width: 1200px) {
+  .master__channels {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .btn--channel-primary {
+    grid-column: auto;
   }
 }
 
